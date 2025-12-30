@@ -1,0 +1,26 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: postgres
+    password: 55224433ffa  
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database: postgresql
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  servlet:
+    encoding:
+      enabled: true
+      charset: UTF-8
+      force: true
+server:
+  address: 0.0.0.0
+  port: 8080
+jwt:
+  secret: mySecretKeyMySecretKeyMySecretKeyMySecretKeyMySecretKey # минимум 256 бит (32 символа)
+  expiration: 86400000 # 24 часа
